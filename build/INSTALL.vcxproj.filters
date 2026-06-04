@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\thomas price\Desktop\bitdrop\build\CMakeFiles\cb12176ac32abd85e626c423b3d2b911\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A371B40B-5ED4-3067-9867-460DA9E85AE0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

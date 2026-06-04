@@ -1,0 +1,10 @@
+^C:\USERS\THOMAS PRICE\DESKTOP\BITDROP\BUILD\CMAKEFILES\CB12176AC32ABD85E626C423B3D2B911\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/thomas price/Desktop/bitdrop" "-BC:/Users/thomas price/Desktop/bitdrop/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/thomas price/Desktop/bitdrop/build/bitdrop.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

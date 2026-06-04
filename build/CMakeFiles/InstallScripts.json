@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/thomas price/Desktop/bitdrop/build/cmake_install.cmake",
+		"C:/Users/thomas price/Desktop/bitdrop/build/src/cmake_install.cmake",
+		"C:/Users/thomas price/Desktop/bitdrop/build/tools/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
